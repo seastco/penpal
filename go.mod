@@ -4,13 +4,13 @@ go 1.26.7
 
 require (
 	charm.land/bubbles/v2 v2.2.2
-	charm.land/bubbletea/v2 v2.3.0
+	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
 	filippo.io/edwards25519 v1.2.0
 	github.com/google/uuid v1.6.0
 	github.com/lib/pq v1.12.3
 	github.com/tyler-smith/go-bip39 v1.1.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	nhooyr.io/websocket v1.8.17
 )
 
